@@ -1,4 +1,4 @@
-# Hala Oasis — تمرية مع حلا
+# Hala Oasis — تمراية مع حلا
 
 React storefront (RTL) with an original four-chapter scroll-driven oasis experience, campaign photography, SVG icons, reduced-motion support, category filters, 6-item pagination, local cart, dynamic receipt and WhatsApp order link. No customer accounts. Admin HTML and Node serverless APIs are carried forward from V2.
 
