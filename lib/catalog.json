@@ -1,0 +1,202 @@
+[
+  {
+    "id": "m-royal",
+    "name": "تمر المفتل الملكى",
+    "category": "تمور سادة",
+    "weight": "3 كيلو ويزيد",
+    "price": 700,
+    "discount": 0,
+    "image": "assets/campaign-dark.webp",
+    "active": true
+  },
+  {
+    "id": "s-royal",
+    "name": "رطب سكرى ملكى فاخر",
+    "category": "تمور سادة",
+    "weight": "3 كيلو ويزيد",
+    "price": 550,
+    "discount": 0,
+    "image": "assets/campaign-sukkari.webp",
+    "active": true
+  },
+  {
+    "id": "m-special",
+    "name": "تمر المفتل المميز",
+    "category": "تمور سادة",
+    "weight": "3 كيلو",
+    "price": 600,
+    "discount": 0,
+    "image": "assets/campaign-dark.webp",
+    "active": true
+  },
+  {
+    "id": "s-second",
+    "name": "رطب سكرى درجة ثانية",
+    "category": "تمور سادة",
+    "weight": "3 كيلو ويزيد",
+    "price": 450,
+    "discount": 0,
+    "image": "assets/campaign-gold.webp",
+    "active": true
+  },
+  {
+    "id": "ajwa",
+    "name": "عجوة المدينة",
+    "category": "تمور سادة",
+    "weight": "3 كيلو · حباية وسط",
+    "price": 1350,
+    "discount": 0,
+    "image": "assets/campaign-ajwa.webp",
+    "active": true
+  },
+  {
+    "id": "s-third",
+    "name": "رطب سكرى درجة ثالثة طرى",
+    "category": "تمور سادة",
+    "weight": "3 كيلو",
+    "price": 400,
+    "discount": 0,
+    "image": "assets/campaign-gold.webp",
+    "active": true
+  },
+  {
+    "id": "ajwa-box",
+    "name": "عجوة المدينة أكريليك",
+    "category": "عبوات أكريليك",
+    "weight": "500 جرام ويزيد",
+    "price": 400,
+    "discount": 0,
+    "image": "assets/campaign-ajwa.webp",
+    "active": true
+  },
+  {
+    "id": "s-box",
+    "name": "رطب سكرى ملكى أكريليك",
+    "category": "عبوات أكريليك",
+    "weight": "750 جرام",
+    "price": 160,
+    "discount": 0,
+    "image": "assets/campaign-sukkari.webp",
+    "active": true
+  },
+  {
+    "id": "m-box",
+    "name": "تمر المفتل أكريليك",
+    "category": "عبوات أكريليك",
+    "weight": "1 كيلو",
+    "price": 250,
+    "discount": 0,
+    "image": "assets/campaign-plain.webp",
+    "active": true
+  },
+  {
+    "id": "medjool",
+    "name": "مجدول جامبو",
+    "category": "عبوات أكريليك",
+    "weight": "1 كيلو",
+    "price": 250,
+    "discount": 0,
+    "image": "assets/campaign-plain-two.webp",
+    "active": true
+  },
+  {
+    "id": "medjool-3",
+    "name": "مجدول جامبو – عبوة كبيرة",
+    "category": "عبوات أكريليك",
+    "weight": "3 كيلو (بحسب المنيو؛ يحتاج تأكيد)",
+    "price": null,
+    "discount": 0,
+    "image": "assets/campaign-plain-two.webp",
+    "active": true
+  },
+  {
+    "id": "large",
+    "name": "صينية كبيرة شفافة محشى مشكل",
+    "category": "تمور محشية",
+    "weight": "24 تمرة",
+    "price": 550,
+    "discount": 0,
+    "image": "assets/campaign-nuts.webp",
+    "active": true
+  },
+  {
+    "id": "super",
+    "name": "العلبة السوبر محشى مشكل",
+    "category": "تمور محشية",
+    "weight": "24 حباية",
+    "price": 700,
+    "discount": 0,
+    "image": "assets/campaign-roses.webp",
+    "active": true
+  },
+  {
+    "id": "medium",
+    "name": "صينية وسط محشى مشكل",
+    "category": "تمور محشية",
+    "weight": "صينية وسط",
+    "price": 360,
+    "discount": 0,
+    "image": "assets/campaign-stuffed.webp",
+    "active": true
+  },
+  {
+    "id": "plate",
+    "name": "طبق أكريليك محشى مشكل",
+    "category": "تمور محشية",
+    "weight": "12 حباية",
+    "price": 250,
+    "discount": 0,
+    "image": "assets/campaign-round.webp",
+    "active": true
+  },
+  {
+    "id": "small",
+    "name": "صينية صغيرة محشى مشكل",
+    "category": "تمور محشية",
+    "weight": "صينية صغيرة",
+    "price": 200,
+    "discount": 0,
+    "image": "assets/campaign-assorted.webp",
+    "active": true
+  },
+  {
+    "id": "sushi-big",
+    "name": "طبق سوشى كبير محشى مشكل",
+    "category": "تمور محشية",
+    "weight": "طبق كبير",
+    "price": 220,
+    "discount": 0,
+    "image": "assets/campaign-03.webp",
+    "active": true
+  },
+  {
+    "id": "sushi-small",
+    "name": "طبق سوشى صغير محشى مشكل",
+    "category": "تمور محشية",
+    "weight": "طبق صغير",
+    "price": 160,
+    "discount": 0,
+    "image": "assets/campaign-07.webp",
+    "active": true
+  },
+  {
+    "id": "mini",
+    "name": "علبة مينى جامبو محشى",
+    "category": "تمور محشية",
+    "weight": "3 تمرات",
+    "price": 50,
+    "discount": 0,
+    "image": "assets/campaign-gift.webp",
+    "active": true
+  },
+  {
+    "id": "palm",
+    "name": "النخلة بالوزن",
+    "category": "هدايا وضيافة",
+    "weight": "النخلة فارغة 100 ج + وزن التمر المحشى",
+    "price": null,
+    "discount": 0,
+    "image": "assets/campaign-round.webp",
+    "active": true
+  }
+]
