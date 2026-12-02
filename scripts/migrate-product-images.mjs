@@ -30,10 +30,10 @@ for(const p of products){
   const filename=image.hash+'.'+image.ext;
   const previewPath='preview-catalog-v3/'+filename;
   const productPath='products/'+filename;
-  const candidates=await list({prefix:previewPath,limit:10});
+  const candidates=await list({token:process.env.BLOB_READ_WRITE_TOKEN,prefix:previewPath,limit:10});
   let file=candidates.blobs.find(x=>x.pathname===previewPath);
-  if(!file){const existing=await list({prefix:productPath,limit:10});file=existing.blobs.find(x=>x.pathname===productPath);}
-  if(!file)file=await put(productPath,image.bytes,{access:'public',addRandomSuffix:false,allowOverwrite:false,contentType:image.type,cacheControlMaxAge:31536000});
+  if(!file){const existing=await list({token:process.env.BLOB_READ_WRITE_TOKEN,prefix:productPath,limit:10});file=existing.blobs.find(x=>x.pathname===productPath);}
+  if(!file)file=await put(productPath,image.bytes,{token:process.env.BLOB_READ_WRITE_TOKEN,access:'public',addRandomSuffix:false,allowOverwrite:false,contentType:image.type,cacheControlMaxAge:31536000});
   url=file.url;
   if(typeof url!=='string'||!url.startsWith('https://'))throw Error('Invalid Blob URL');
   const response=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(20000)});

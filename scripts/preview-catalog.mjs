@@ -23,9 +23,9 @@ else {
   if(!url){
    if(blobEnabled){
     const pathname='preview-catalog-v3/'+filename;
-    const existing=await blob.list({prefix:pathname,limit:10});
+    const existing=await blob.list({token:process.env.BLOB_READ_WRITE_TOKEN,prefix:pathname,limit:10});
     const saved=existing.blobs.find(item=>item.pathname===pathname);
-    const result=saved||await blob.put(pathname,image.bytes,{access:'public',addRandomSuffix:false,allowOverwrite:false,contentType:image.type,cacheControlMaxAge:31536000});
+    const result=saved||await blob.put(pathname,image.bytes,{token:process.env.BLOB_READ_WRITE_TOKEN,access:'public',addRandomSuffix:false,allowOverwrite:false,contentType:image.type,cacheControlMaxAge:31536000});
     url=result.url;
     if(typeof url!=='string'||!url.startsWith('https://'))throw Error('Invalid Blob image URL');
     const check=await fetch(url,{signal:AbortSignal.timeout(20000),cache:'no-store'});
