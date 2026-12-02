@@ -8,8 +8,10 @@
     "build": "vite build",
     "preview": "vite preview",
     "api": "node --env-file-if-exists=.env server.mjs",
-    "prebuild": "node scripts/optimize-images.mjs",
-    "predev": "node scripts/optimize-images.mjs"
+    "prebuild": "node scripts/preview-catalog.mjs && node scripts/optimize-images.mjs && node --test tests/product-images.test.mjs",
+    "predev": "node scripts/optimize-images.mjs",
+    "test:images": "node --test tests/product-images.test.mjs",
+    "migrate:images": "node --env-file-if-exists=.env scripts/migrate-product-images.mjs"
   },
   "dependencies": {
     "react": "^19.1.0",
@@ -17,7 +19,8 @@
     "@vercel/analytics": "^1.5.0",
     "@vercel/speed-insights": "^1.2.0",
     "@fontsource/cairo": "^5.2.0",
-    "@fontsource/amiri": "^5.2.0"
+    "@fontsource/amiri": "^5.2.0",
+    "@vercel/blob": "^2.0.0"
   },
   "devDependencies": {
     "vite": "^6.4.0",

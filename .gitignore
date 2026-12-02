@@ -11,3 +11,6 @@ dist/
 # Generated responsive image assets
 /public/assets/optimized-v2/
 /src/generated-images.json
+
+/lib/generated-preview-catalog.json
+/public/assets/preview-catalog-v3/

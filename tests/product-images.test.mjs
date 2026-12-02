@@ -1,0 +1,7 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {inlineImage,publicCatalog,persistProductImage} from '../lib/product-images.mjs';
+const sample='data:image/png;base64,'+Buffer.from([137,80,78,71,13,10,26,10,1,2,3]).toString('base64');
+test('separate inline images without changing product fields or source',()=>{const original=[{id:'a b',active:true,category:'dates',price:100,image:sample},{id:'hidden',active:true,category:'hidden',image:sample},{id:'inactive',active:false,image:sample},{id:'external',active:true,image:'https://example.com/image.webp'}];const result=publicCatalog(original,['hidden']);assert.equal(result.length,2);assert.equal(result[0].price,100);assert.match(result[0].image,/^\/api\/product-image\?id=a%20b&v=[a-f0-9]{64}$/);assert.equal(original[0].image,sample);assert.equal(result[1].image,original[3].image)});
+test('raster type and content fingerprint verified',()=>{assert.equal(inlineImage(sample).type,'image/png');assert.equal(inlineImage('data:image/png;base64,PHN2Zz4='),null);assert.equal(inlineImage('https://example.com/x'),null)});
+test('upload keeps original raster bytes and only returns URL',async()=>{const url=await persistProductImage(sample,{prefix:'preview-test',putImage:async(path,bytes,options)=>{assert.match(path,/^preview-test\/[a-f0-9]{64}\.png$/);assert.deepEqual(bytes,inlineImage(sample).bytes);assert.equal(options.access,'public');return {url:'https://example.com/blob.png'}}});assert.equal(url,'https://example.com/blob.png')});
