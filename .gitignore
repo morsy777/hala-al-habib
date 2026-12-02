@@ -7,3 +7,7 @@ node_modules/
 
 node_modules/
 dist/
+
+# Generated responsive image assets
+/public/assets/optimized-v2/
+/src/generated-images.json
