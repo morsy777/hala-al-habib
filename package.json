@@ -11,7 +11,8 @@
     "prebuild": "node scripts/preview-catalog.mjs && node scripts/optimize-images.mjs && node --test tests/product-images.test.mjs",
     "predev": "node scripts/optimize-images.mjs",
     "test:images": "node --test tests/product-images.test.mjs",
-    "migrate:images": "node --env-file-if-exists=.env scripts/migrate-product-images.mjs"
+    "migrate:images": "node --env-file-if-exists=.env scripts/migrate-product-images.mjs",
+    "postbuild": "node scripts/migrate-product-images.mjs --build"
   },
   "dependencies": {
     "react": "^19.1.0",
