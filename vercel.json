@@ -24,6 +24,10 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
+      "source": "/admin/analytics",
+      "destination": "/admin.html"
+    },
+    {
       "source": "/admin",
       "destination": "/admin.html"
     }
